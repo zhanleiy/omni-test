@@ -1,0 +1,10 @@
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_001.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "今天天气不错，我们下午去公园散步吧。"}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_002.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "这份报告需要在周五之前提交，请大家注意截止时间。"}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_003.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "麻烦帮我查一下明天上午十点从北京到上海的高铁票还有没有。"}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_004.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "人工智能技术的快速发展正在深刻改变各行各业的生产方式和商业模式。"}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_005.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "我想点一份宫保鸡丁、一碗米饭，再来一杯柠檬水，谢谢。"}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_006.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "系统检测到您的账户存在异常登录行为，请立即修改密码并开启两步验证。"}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_007.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "这道数学题的解题思路是先求公因数，再利用辗转相除法得出最终结果。"}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_008.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "会议室三号下午两点已经被预订了，你们可以换到五号会议室开会。"}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_009.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "最近股市波动比较大，建议分散投资，不要把所有资金集中在单一板块。"}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "audio": "/data/audio/sample_010.wav"}, {"type": "text", "text": "请转写这段音频的内容"}]}, {"role": "assistant", "content": "小朋友们，今天我们来学习拼音，跟我一起读：a、o、e、i、u、ü。"}]}
